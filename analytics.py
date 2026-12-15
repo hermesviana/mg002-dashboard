@@ -317,19 +317,9 @@ df_peso = historico_feed(f"{GRUPO}.pesokg")
 df_disponivel = historico_feed(f"{GRUPO}.utilizadopct")
 df_alerta = historico_feed(f"{GRUPO}.alerta")
 
-st.write("DEBUG - Grupo:", GRUPO)
-st.write("DEBUG - Feed peso:", f"{GRUPO}.pesokg")
-st.write("DEBUG - Peso recebido:", peso)
-st.write("DEBUG - Feed disponivel:", f"{GRUPO}.utilizadopct")
-st.write("DEBUG - Disponível recebido:", disponivel)
-st.write("DEBUG - Feed alerta:", f"{GRUPO}.alerta")
-st.write("DEBUG - Alerta recebido:", alerta)
-
 # ==================================
 # CABEÇALHO
 # ==================================
-
-st.title("📡 APP GÁS")
 st.caption(f"Cliente: {CLIENTE}")
 
 st.subheader(f"📡 {EQUIPAMENTO}")
